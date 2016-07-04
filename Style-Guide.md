@@ -1,4 +1,3 @@
-# Style Guide
 * 2 space indent
 * 80 character max width
 * camelCase variables and functions
